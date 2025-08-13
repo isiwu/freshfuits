@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		144665502E4CFB3700E71492 /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1446654F2E4CFB3700E71492 /* Launch Screen.storyboard */; };
 		14E01D2B2E4BB4A200F1AEC7 /* FreshFruitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14E01D2A2E4BB4A200F1AEC7 /* FreshFruitApp.swift */; };
 		14E01D2D2E4BB4A200F1AEC7 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14E01D2C2E4BB4A200F1AEC7 /* ContentView.swift */; };
 		14E01D2F2E4BB4A200F1AEC7 /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14E01D2E2E4BB4A200F1AEC7 /* Item.swift */; };
@@ -15,6 +16,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		1446654F2E4CFB3700E71492 /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
 		14E01D272E4BB4A200F1AEC7 /* FreshFruit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FreshFruit.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		14E01D2A2E4BB4A200F1AEC7 /* FreshFruitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreshFruitApp.swift; sourceTree = "<group>"; };
 		14E01D2C2E4BB4A200F1AEC7 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -57,6 +59,7 @@
 				14E01D2C2E4BB4A200F1AEC7 /* ContentView.swift */,
 				14E01D2E2E4BB4A200F1AEC7 /* Item.swift */,
 				14E01D302E4BB4A600F1AEC7 /* Assets.xcassets */,
+				1446654F2E4CFB3700E71492 /* Launch Screen.storyboard */,
 				14E01D322E4BB4A600F1AEC7 /* Preview Content */,
 			);
 			path = FreshFruit;
@@ -128,6 +131,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				144665502E4CFB3700E71492 /* Launch Screen.storyboard in Resources */,
 				14E01D342E4BB4A600F1AEC7 /* Preview Assets.xcassets in Resources */,
 				14E01D312E4BB4A600F1AEC7 /* Assets.xcassets in Resources */,
 			);
@@ -281,6 +285,7 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen.storyboard";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -309,6 +314,7 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen.storyboard";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
